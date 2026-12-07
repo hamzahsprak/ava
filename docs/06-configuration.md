@@ -52,6 +52,7 @@ Arguments passed to the CLI will always take precedence over the CLI options con
 - `failWithoutAssertions`: if `false`, does not fail a test if it doesn't run [assertions](./03-assertions.md)
 - `environmentVariables`: specifies environment variables to be made available to the tests. The environment variables defined here override the ones from `process.env`
 - `serial`: if `true`, prevents parallel execution of tests within a file
+- `randomize`: if `true`, runs test files and tests in a random order, reporting the seed so the order can be replayed with the `--seed` CLI flag. The seed itself cannot be configured; see [randomizing test order](./05-command-line.md#randomizing-test-order)
 - `tap`: if `true`, enables the [TAP reporter](./05-command-line.md#tap-reporter)
 - `verbose`: if `true`, enables verbose output (though there currently non-verbose output is not supported)
 - `snapshotDir`: specifies a fixed location for storing snapshot files. Use this if your snapshots are ending up in the wrong location
